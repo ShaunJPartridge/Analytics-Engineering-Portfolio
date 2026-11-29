@@ -106,18 +106,18 @@ The dataset used for this analysis was downloaded from Kaggle and can be found a
 
 ### 5. Share & Visualize Results
 
-**4.a Time-Series Trends Visuals**:
+**5.a Time-Series Trends Visuals**:
 
    |![](pics/home-db-all.png)|![](pics/home-db-urban-low-fastest-avg-time.png)|
    |:-:|:-:|
    |![](pics/home-db-semi-urban-high-lowest-avg-time.png)|![](pics/home-db-all-traffic-other-area.png)|
    
-**4.b Traffic Pattern Insights Visuals**:
+**5.b Traffic Pattern Insights Visuals**:
 
    |![](pics/home-db-traffic-jam-all-areas.png)|![](pics/home-db-low-traffic-all-areas.png)|
    |:-:|:-:|
 
-**4.c Descriptive & Exploratory Analysis Visuals**:
+**5.c Descriptive & Exploratory Analysis Visuals**:
 
    |![](pics/cats-db.png)|![](pics/cats-db-feb.png)|
    |:-:|:-:|
@@ -144,7 +144,7 @@ The dataset used for this analysis was downloaded from Kaggle and can be found a
 
    - Assign motorcycle deliveries for congested routes
 
-   - Focus on high-efficiency time slots (Evenings, Weds/Thurs) to deliver packages
+   - Focus on high-efficiency time slots (Evenings, Weds/Sun) to deliver packages
 
    - Use agent performance data for training purposes
 

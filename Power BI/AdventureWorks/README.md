@@ -1,6 +1,6 @@
 # Adventure Works Data Analysis
 
-This data analysis involved tracking KPI's, compare regional performance, analyze product-level trends, and identify high-level customers for Adventure Works, a global manufacturing company that produces cycling equipment and accessories. The data used for this analyis was a folder of raw csv files containing information about transactions, returns, products, customers, and sales territories between 1/1/2020 and 6/1/2022.
+This data analysis involved tracking KPIs, comparing regional performance, analyzing product-level trends, and identifying high-level customers for Adventure Works, a global manufacturing company that produces cycling equipment and accessories. The data used for this analysis was a folder of raw csv files containing information about transactions, returns, products, customers, and sales territories between 1/1/2020 and 6/1/2022.
 
 # Technologies Used
  - [Microsoft Power BI](https://www.microsoft.com/en-us/power-platform/products/power-bi)
@@ -20,7 +20,7 @@ The first step was identifying stakeholders' problem(s) or question(s) that need
 
 
 # Prepare the Data
-The second step was organizing and structuring the data from multiple files using data models. Three were made to create relationships between the fact and dimensional tables, allowing for efficient analysis and insighful visualizations by establishing clear connections between different data points. The metrics that will be used throughout this analysis and help answer the questions above are: revenue, profit, total orders, and return rate. To help visualize these metrics, KPI's and charts will be used to track the company's performance and cards and tables will display category visualizations.
+The second step was organizing and structuring the data from multiple files using data models. Three were made to create relationships between the fact and dimensional tables, allowing for efficient analysis and insightful visualizations by establishing clear connections between different data points. The metrics that will be used throughout this analysis and help answer the questions above are: revenue, profit, total orders, and return rate. To help visualize these metrics, KPIs and charts will be used to track the company's performance and cards and tables will display category visualizations.
 
 # Clean & Prepare the Data
 The third step involved cleaning and manipulating the data using M code in the Power Query Editor and DAX in table view. In the Power Query Editor, the first step was to create column headers by promoting the first row of data in each table. After making column headers, some of the columns were either deleted or have data types manipulated so that the data could be more intuitive as well as easier to use for calculations. The following steps were created to make new calculated columns using M code's Date/Time functions:
@@ -29,7 +29,7 @@ The third step involved cleaning and manipulating the data using M code in the P
  - Month and Month Name
  - Start of Year and Year
 
-In table view, columns were formatted intuitvely to the data they contained, such as those containing currency as strings and changing it to either a decimal or whole number. DAX function were also used to create the following calculated columns:
+In table view, columns were formatted intuitively to the data they contained, such as those containing currency as strings and changing it to either a decimal or whole number. DAX functions were also used to create the following calculated columns:
  - Customer Full Name
  - Income Level
  - Customer Priority
@@ -52,7 +52,7 @@ The Total Orders and Revenue (Customer Detail) columns are blank because they ar
 ![Screenshot 2025-02-15 191506](https://github.com/user-attachments/assets/4dc79311-741f-45b8-9b00-f549ff111b71)
 
 # Share & Visualize Results
-After creating the measures, three filtered dashboards were used to visualize them and show stakeholders KPI's and key metrics. The first was a top-level dashboard used for executive stakeholders such as the CEO, COO, and VP, to show the company's overall performance. Total profit, returns, revenue, orders, and orders by category were illustrated in the dashboard below using cards and a bar graph.
+After creating the measures, three filtered dashboards were used to visualize them and show stakeholders KPIs and key metrics. The first was a top-level dashboard used for executive stakeholders such as the CEO, COO, and VP, to show the company's overall performance. Total profit, returns, revenue, orders, and orders by category were illustrated in the dashboard below using cards and a bar graph.
 
 ![AW-EXEC-DB](https://github.com/user-attachments/assets/bcea88ba-a7c7-4bd2-8d4d-200d332dffa1)
 
@@ -78,12 +78,12 @@ Since Adventure Works is a global company, a map dashboard was used to illustrat
 
 It is apparent that North America, the United States in particular, placed the most orders, followed by Europe, and then Australia.
 
-To get a closer look at these orders, a customer dashboard with two views was used to capture more insights at customer purchasing trends and metrics. The orders by income level and occupation metrics indicate that professionals with an average income made the most purchases. Professionals, on average, also generate almost $200 more in revenue than customers in other any occupations. It's also worth noting that customers in a management role or have a high income made the least amount of purchases.
+To get a closer look at these orders, a customer dashboard with two views was used to capture more insights at customer purchasing trends and metrics. The orders by income level and occupation metrics indicate that professionals with an average income made the most purchases. Professionals, on average, also generate almost $200 more in revenue than customers in any other occupations. It's also worth noting that customers in a management role or with a high income made the least amount of purchases.
 
 
 ![image](https://github.com/user-attachments/assets/cc35f607-127f-4461-8220-6a5d607ae3e9)
 
-The top customer by revenue overall was Mr. Maurice Shan but between 2021 and 2021 it was Mr. Larry Vazquez. The top 100 customers were also sorted by revenue generated over orders placed. 
+The top customer by revenue overall was Mr. Maurice Shan but between 2020 and 2021 it was Mr. Larry Vazquez. The top 100 customers were also sorted by revenue generated over orders placed. 
 
 <table>
  <tr>
@@ -103,4 +103,4 @@ Another interesting observation was that as the amount of customers increased ov
 
 
 # Act (Draw Conclusions & Recommend Actions)
-There are a couple calls to action now for upper management to drive sales and increase revenue. One is to expand their customer base in more countries. This can be done with advertising to a wider audience and opening more locations in other countries. Two, is adjusting to the customers and market to drive more revenue per customer. This can be acheived by identifying different customer segments and tailoring marketing and pricing strategies to their needs.
+There are a couple calls to action now for upper management to drive sales and increase revenue. One is to expand their customer base in more countries. This can be done with advertising to a wider audience and opening more locations in other countries. Two, is adjusting to the customers and market to drive more revenue per customer. This can be achieved by identifying different customer segments and tailoring marketing and pricing strategies to their needs.

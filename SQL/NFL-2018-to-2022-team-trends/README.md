@@ -66,12 +66,12 @@ containing the following computed stats for each season:
   - yr_dst_points (defense/special teams points)
   - yr_turnovers
 
-A CTE and aggregation functions we're used to gather the stats above. The CTE, getSums, involved combining a home and away table by UNIONing the stats that we're generated in step three, for each team when they were the away and home team, and then using the SUM function to accumulate each stat for each team. The CTE is grouped by team and ordered by date. The date column is selected so that the stats can be queried by the date in the next query. Below is the CTE.
+A CTE and aggregation functions were used to gather the stats above. The CTE, getSums, involved combining a home and away table by UNIONing the stats that were generated in step three, for each team when they were the away and home team, and then using the SUM function to accumulate each stat for each team. The CTE is grouped by team and ordered by date. The date column is selected so that the stats can be queried by the date in the next query. Below is the CTE.
 
 ![getSums-SS1](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/assets/47838616/1b7d4281-524d-49c9-a602-dc4cff93676b)
 ![getSums-SS2](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/assets/47838616/7b4d786c-e056-43f3-96e8-73c9a7fd5a31)
 
-The next and final query was used to get teams' name, along with their record and stats for each season from 2018 to 2022. The seasons were gathered by JOINing 5 tables, each representing a season, on the name column. Each stat returned respresents the average for that particular stat in every season. Each season 
+The next and final query was used to get teams' name, along with their record and stats for each season from 2018 to 2022. The seasons were gathered by JOINing 5 tables, each representing a season, on the name column. Each stat returned represents the average for that particular stat in every season. Each season 
 is collected by using the date column in the WHERE clause of each subquery. The final table is ordered by teams' total wins over the last 5 seasons in descending order. The query can be referenced below.
 
 ![final-query-1-ss](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/assets/47838616/190a8255-5024-4ed9-9bdc-2f34805c037f)
@@ -79,15 +79,9 @@ is collected by using the date column in the WHERE clause of each subquery. The 
 ![final-query-3-ss](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/assets/47838616/a7d93b3b-2a35-479e-91ee-d60d94718d0c)
 ![final-query-ss-4](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/assets/47838616/d715aa94-031d-424e-a2bf-d6a981d8b60c)
 
-
-
-
-
-
-
 # Share
-The results from the query above will now be exported to Google Sheets so that they can be shared in a more concise manner. A new tab was created in the spreadsheet to show the most winningest teams', highlighted in bright blue, and the rest of the leagues' (ROL) stat averages over the past five seasons. Conditional formatting was used to visualize the averages for each team, as well as compare the averages of the most winningest teams to the ROL. The AVERAGE function was used in the new tab to get the averages of each stat for each team using data from the imported spreadsheet, NFL_TEAM_STATS_2018_TO_2022, from Google BigQuery. The parameters passed in the function are the following:
-  - NFL_TEAM_STATS_2018_TO_2022!C2: this represents the stat for a paricular team in the 2018 season
+The results from the query above will now be exported to Google Sheets so that they can be shared in a more concise manner. A new tab was created in the spreadsheet to show the most winningest teams, highlighted in bright blue, and the rest of the league's (ROL) stat averages over the past five seasons. Conditional formatting was used to visualize the averages for each team, as well as compare the averages of the most winningest teams to the ROL. The AVERAGE function was used in the new tab to get the averages of each stat for each team using data from the imported spreadsheet, NFL_TEAM_STATS_2018_TO_2022, from Google BigQuery. The parameters passed in the function are the following:
+  - NFL_TEAM_STATS_2018_TO_2022!C2: this represents the stat for a particular team in the 2018 season
   - NFL_TEAM_STATS_2018_TO_2022!L2: this represents the stat for the same team in the 2019 season
   - NFL_TEAM_STATS_2018_TO_2022!U2: this represents the stat for the same team in the 2020 season
   - NFL_TEAM_STATS_2018_TO_2022!AD2: this represents the stat for the same team in the 2021 season
@@ -98,7 +92,7 @@ Each stat column represents the range of data that the conditional formatting wa
 ![team-avgs-ss-1](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/assets/47838616/d286b5b0-1245-49e2-bf7e-c818b21271ad)
 ![team-avgs-ss-2](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/assets/47838616/c6b5b835-bb4d-4edb-acf1-314cd0995282)
 
-Next, a 9x3 table with conditional formatting was created to compare the top 13 most winningest teams and the ROL' stat averages over the past five seasons. Thirteen teams were used instead of ten because two teams were tied at 3rd place and three teams were tied at 9th place. The table can be reference below.
+Next, a 9x3 table with conditional formatting was created to compare the top 13 most winningest teams and the ROL's stat averages over the past five seasons. Thirteen teams were used instead of ten because two teams were tied at 3rd place and three teams were tied at 9th place. The table can be referenced below.
 
 ![avg-table-ss](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/assets/47838616/55e5d8c1-c08c-4099-833c-d736aa94445f)
 

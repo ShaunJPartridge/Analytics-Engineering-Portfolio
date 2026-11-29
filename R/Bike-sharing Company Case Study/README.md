@@ -42,18 +42,18 @@ library(lubridate)
 
 ``` r
 # Reading in each .csv file into its own data frame
-df_202205_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202205-divvy-tripdata.csv")
-df_202206_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202206-divvy-tripdata.csv")
-df_202207_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202207-divvy-tripdata.csv")
-df_202208_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202208-divvy-tripdata.csv")
-df_202209_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202209-divvy-tripdata.csv")
-df_202210_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202210-divvy-tripdata.csv")
-df_202211_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202211-divvy-tripdata.csv")
-df_202212_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202212-divvy-tripdata.csv")
-df_202301_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202301-divvy-tripdata.csv")
-df_202302_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202302-divvy-tripdata.csv")
-df_202303_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202303-divvy-tripdata.csv")
-df_202304_trip_data <- read.csv("C:/Users/spart/OneDrive/Desktop/BikeShareData/202304-divvy-tripdata.csv")
+df_202205_trip_data <- read.csv("data/202205-divvy-tripdata.csv")
+df_202206_trip_data <- read.csv("data/202206-divvy-tripdata.csv")
+df_202207_trip_data <- read.csv("data/202207-divvy-tripdata.csv")
+df_202208_trip_data <- read.csv("data/202208-divvy-tripdata.csv")
+df_202209_trip_data <- read.csv("data/202209-divvy-tripdata.csv")
+df_202210_trip_data <- read.csv("data/202210-divvy-tripdata.csv")
+df_202211_trip_data <- read.csv("data/202211-divvy-tripdata.csv")
+df_202212_trip_data <- read.csv("data/202212-divvy-tripdata.csv")
+df_202301_trip_data <- read.csv("data/202301-divvy-tripdata.csv")
+df_202302_trip_data <- read.csv("data/202302-divvy-tripdata.csv")
+df_202303_trip_data <- read.csv("data/202303-divvy-tripdata.csv")
+df_202304_trip_data <- read.csv("data/202304-divvy-tripdata.csv")
 ```
 
 # Process
@@ -207,15 +207,15 @@ a data visualization library, and create a plot for each one.
 Plot to display the average ride duration per rider group for each day
 of the week
 
-![](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/blob/main/R/Bike-sharing%20Company%20Case%20Study/Images/2023-06-14.png)<!-- -->
+![](Images/2023-06-14.png)<!-- -->
 
 Plot to display the count of each rider group for each day of the week
 
-![](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/blob/main/R/Bike-sharing%20Company%20Case%20Study/Images/2023-06-14%20(1).png)<!-- -->
+![](Images/2023-06-14%20(1).png)<!-- -->
 
 Plot to display the count of each rider group for every month
 
-![](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/blob/main/R/Bike-sharing%20Company%20Case%20Study/Images/2023-06-14%20(2).png)<!-- -->
+![](Images/2023-06-14%20(2).png)<!-- -->
 
 # Act
 

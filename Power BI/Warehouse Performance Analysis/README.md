@@ -1,11 +1,12 @@
-# Warehouse Performance Analysis - Part 2   
-click [here](https://github.com/ShaunJPartridge/Data-Analytics-Portfolio/tree/main/SQL/Warehouse%20Performance%20Analysis) for Part 1
+# Warehouse Performance Analysis - Part 2
+
+This is the Power BI visualization layer for the warehouse performance analysis — see [Part 1](../../SQL/Warehouse%20Performance%20Analysis) for the underlying SQL data modeling and cleaning steps.
 
 ### 5. Share & Visualize Results  
 
 ## Warehouse Operations Section  
 
-Three major stats (MAE, turnaround time, and total orders) are presented for all warehouses to show their performance againt one another.  
+Three major stats (MAE, turnaround time, and total orders) are presented for all warehouses to show their performance against one another.  
 
 **Mean Absolute Error:**  
 At its core, [MAE](https://www.numberanalytics.com/blog/mastering-mean-absolute-error) quantifies the average magnitude of errors in a set of predictions, without considering their direction (i.e., whether the errors are positive or negative). In the context of this analysis, the MAE measures the accuracy of warehouse demand forecasting. Below, are the MAE's for each warehouse.   
@@ -31,23 +32,23 @@ Below, are the weekly actual and forecasted orders trend lines for each warehous
 
 ![](pics/frankfort-actual-forecasted.png)|  
 |---|
-|Frankfort Fullfillment Center|
+|Frankfort Fulfillment Center|
 
 ![](pics/knoxville-actual-forecasted.png)|  
 |---|
-|Knoxville Fullfillment Center|
+|Knoxville Fulfillment Center|
 
 ![](pics/lansing-actual-forecasted.png)|  
 |---|
-|Lansing Fullfillment Center|
+|Lansing Fulfillment Center|
 
 ![](pics/memphis-actual-forecasted.png)|  
 |---|
-|Memphis Fullfillment Center|
+|Memphis Fulfillment Center|
 
 ![](pics/somerset-actual-forecasted.png)|  
 |---|
-|Somerset Fullfillment Center|
+|Somerset Fulfillment Center|
 
 ## Customer Insights Section
 
@@ -79,33 +80,33 @@ Below, are the weekly actual and forecasted orders trend lines for each warehous
 
 ![](pics/lansing-customers.png)|  
 |---|
-|Lansing Fullfillment Center|  
+|Lansing Fulfillment Center|  
 
 ![](pics/ann-arbor-customers.png)|  
 |---|
-|Ann Arbor Fullfillment Center|  
+|Ann Arbor Fulfillment Center|  
 
 ![](pics/memphis-customers.png)|  
 |---|
-|Memphis Fullfillment Center|  
+|Memphis Fulfillment Center|  
 
 ![](pics/frankfort-customers.png)|  
 |---|
-|Frankfort Fullfillment Center|  
+|Frankfort Fulfillment Center|  
 
 ![](pics/somerset-customers.png)|  
 |---|
-|Somerset Fullfillment Center|  
+|Somerset Fulfillment Center|  
 
 ![](pics/knoxville-customers.png)|  
 |---|
-|Knoxville Fullfillment Center|
+|Knoxville Fulfillment Center|
 
 ### 6. Act (Draw Conclusions & Recommend Actions)
 
 **Overall Warehouse Insights:**  
 
-The Somerset Fulfillment Center is the most accurate facility when it comes to forecasting orders with a MAE of 2.43, the Knoxville Fulfillment Center is right behind it at 2.46, and then the Frankfort Fulfillment Center at 2.60. The Ann Arbor warehouse has the biggest gap between it's actual and forecasted orders with a MAE of 8.69, followed by the Memphis Fulfillment Center's MAE is 8.37, and then the Lansing Fulfillment Center at 7.51.
+The Somerset Fulfillment Center is the most accurate facility when it comes to forecasting orders with a MAE of 2.43, the Knoxville Fulfillment Center is right behind it at 2.46, and then the Frankfort Fulfillment Center at 2.60. The Ann Arbor warehouse has the biggest gap between its actual and forecasted orders with a MAE of 8.69, followed by the Memphis Fulfillment Center's MAE at 8.37, and then the Lansing Fulfillment Center at 7.51.
 
 The average turnaround time to fulfill orders is 3 days, company-wide.
 
@@ -116,9 +117,9 @@ The Lansing Fulfillment Center has the most orders at 3,178, Ann Arbor had the 2
 
 Important note, a customer can return to multiple warehouses 
 
-2,721 returning cutomers; 6,065 total customers; 44.86 customer return rate; avg days between orders 109.66 days
+2,721 returning customers; 6,065 total customers; 44.86 customer return rate; avg days between orders 109.66 days
 
-The amount of returning customers gradually increased throughout the year with a slight regression in November at 454. December seen the most returning customers at 494.
+The amount of returning customers gradually increased throughout the year with a slight regression in November at 454. December saw the most returning customers at 494.
 
 The Lansing Fulfillment Center has the most returning customers at 449 with 16.75 retention rate. Ann Arbor & Memphis followed at 407 (15.87) and 259 (12.24). Frankfort, Somerset,
 and Knoxville warehouses have the least returning customers at 15 (3.09), 13 (2.43), and 7 (2.08).
