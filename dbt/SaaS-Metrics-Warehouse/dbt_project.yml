@@ -1,0 +1,8 @@
+name: saas_metrics_warehouse
+version: "1.0.0"
+config-version: 2
+profile: saas-metrics-profile
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+test-paths: ["tests"]

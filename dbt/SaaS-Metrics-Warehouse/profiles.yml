@@ -1,0 +1,7 @@
+  saas-metrics-profile:
+    target: dev
+    outputs:
+      dev:
+        type: duckdb
+        path: saas_metrics.duckdb
+        threads: 4
