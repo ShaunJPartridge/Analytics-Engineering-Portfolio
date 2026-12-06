@@ -3,5 +3,5 @@ select
     company_name,
     segment,
     country,
-    cast(signup_date as date) as signup_date
+    CAST(signup_date as DATE) as signup_date
 from {{ ref('raw_customers') }}

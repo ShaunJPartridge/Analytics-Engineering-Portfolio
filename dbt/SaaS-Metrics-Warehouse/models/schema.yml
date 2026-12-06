@@ -3,8 +3,61 @@ models:
   - name: stg_customers
     columns:
       - name: customer_id
-        tests: [unique, not_null]
+        data_tests: 
+          - unique 
+          - not_null
+      - name: signup_date
+        data_tests: 
+          - not_null
+      - name: segment
+        data_tests: 
+          - not_null
+
   - name: stg_subscription_events
     columns:
       - name: event_id
-        tests: [unique, not_null]
+        data_tests: 
+          - unique 
+          - not_null
+      - name: customer_id
+        data_tests: 
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: plan_id
+        data_tests: 
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_plans')
+                field: plan_id
+      - name: event_type
+        data_tests: 
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['new','cancel', 'upgrade', 'downgrade', 'reactivate']
+      - name: event_date
+        data_tests: 
+          - not_null
+      - name: mrr_after
+        data_tests: 
+          - not_null
+          - dbt_utils.expression_is_true:
+              arguments:
+                expression: ">= 0.00"
+
+  - name: stg_plans
+    columns:
+      - name: plan_id
+        data_tests: 
+          - unique 
+          - not_null
+      - name: monthly_price
+        data_tests:
+          - not_null
+          - dbt_utils.expression_is_true:
+              arguments:
+                expression: ">= 0.00"
